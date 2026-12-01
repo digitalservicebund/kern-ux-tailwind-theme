@@ -315,6 +315,18 @@
   --spacing-kern-space-10x-large: var(--kern-metric-space-10x-large);
   --spacing-kern-space-11x-large: var(--kern-metric-space-11x-large);
 
+  /* --kern-component-form-input-width-* */
+  --spacing-kern-form-input-2: var(--kern-component-form-input-width-2);
+  --spacing-kern-form-input-4: var(--kern-component-form-input-width-4);
+  --spacing-kern-form-input-5: var(--kern-component-form-input-width-5);
+  --spacing-kern-form-input-10: var(--kern-component-form-input-width-10);
+  --spacing-kern-form-input-20: var(--kern-component-form-input-width-20);
+  --spacing-kern-form-input-30: var(--kern-component-form-input-width-30);
+
+  /* --kern-typography-reading-width */
+  --spacing-kern-reading: var(--kern-typography-reading-width);
+
+  /* breakpoints */
   --breakpoint-*: initial;
   --breakpoint-sm: 576px;
   --breakpoint-md: 768px;
