@@ -109,8 +109,6 @@ on_purpose_unused_variables.txt
 --kern-color-decorative-brand-default
 --kern-color-feedback-danger-background-contextual
 --kern-color-feedback-danger-contextual
---kern-color-feedback-default
---kern-color-feedback-default-background
 --kern-color-feedback-default-background-contextual
 --kern-color-feedback-default-contextual
 --kern-color-feedback-info-background-contextual
@@ -140,7 +138,6 @@ on_purpose_unused_variables.txt
 --kern-component-kopfzeile-font-size
 --kern-component-kopfzeile-line-height
 --kern-component-kopfzeile-padding
---kern-font-size-14
 --kern-metric-baseline-body-default-padding-bottom
 --kern-metric-baseline-body-default-padding-top
 --kern-metric-baseline-body-large-padding-bottom
@@ -186,8 +183,6 @@ on_purpose_unused_variables.txt
 --kern-metric-border-width-heavy
 --kern-metric-border-width-light
 --kern-metric-border-width-none
---kern-metric-dimension-6x-large
---kern-metric-dimension-7x-large
 --kern-shadow-color
 --kern-shadow-elevation-default
 --kern-shadow-elevation-high

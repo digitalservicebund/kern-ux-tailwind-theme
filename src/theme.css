@@ -251,6 +251,8 @@
   --color-kern-action-state-indicator-shade-active: var(--kern-color-action-state-indicator-shade-active);
   --color-kern-action-state-indicator-tint: var(--kern-color-action-state-indicator-tint);
 
+  --color-kern-feedback-default: var(--kern-color-feedback-default);
+  --color-kern-feedback-default-background: var(--kern-color-feedback-default-background);
   --color-kern-feedback-danger: var(--kern-color-feedback-danger);
   --color-kern-feedback-danger-background: var(--kern-color-feedback-danger-background);
   --color-kern-feedback-info: var(--kern-color-feedback-info);
@@ -288,6 +290,8 @@
   --spacing-kern-dimension-3x-large: var(--kern-metric-dimension-3x-large);
   --spacing-kern-dimension-4x-large: var(--kern-metric-dimension-4x-large);
   --spacing-kern-dimension-5x-large: var(--kern-metric-dimension-5x-large);
+  --spacing-kern-dimension-6x-large: var(--kern-metric-dimension-6x-large);
+  --spacing-kern-dimension-7x-large: var(--kern-metric-dimension-7x-large);
 
   --spacing-kern-dimension-media-small: var(--kern-metric-dimension-media-small);
   --spacing-kern-dimension-media-default: var(--kern-metric-dimension-media-default);
@@ -342,6 +346,7 @@
 
   --text-*: initial;
   --text-kern-12: var(--kern-font-size-12);
+  --text-kern-14: var(--kern-font-size-14);
   --text-kern-16: var(--kern-font-size-16);
   --text-kern-18: var(--kern-font-size-18);
   --text-kern-20: var(--kern-font-size-20);
