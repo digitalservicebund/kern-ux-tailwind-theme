@@ -1,0 +1,9 @@
+@theme inline {
+  /*
+   * Set the base --spacing to the rem equivalent of 1px.
+   *
+   * This makes spacing utilities like `m-8` or `p-16` equivalent to the
+   * pixel-based KERN equivalents like `m-kern-8` and `p-kern-16`.
+   */
+  --spacing: 0.0625rem;
+}

@@ -2,3 +2,21 @@ commit-msg:
   commands:
     "lint commit message":
       run: npx commitlint --edit {1}
+
+pre-commit:
+  parallel: true
+  commands:
+    typecheck:
+      tags: typecheck
+      run: npm run typecheck
+    lint:
+      tags: lint
+      run: npm run lint
+    check-format:
+      tags: style
+      run: npm run format:check
+    test:
+      tags: test
+      run: npm test
+      env:
+        CI: "true"

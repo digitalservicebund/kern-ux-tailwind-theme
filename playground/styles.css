@@ -10,7 +10,7 @@
 
 /* use the KERN UX theme */
 /* @import "@digitalservicebund/kern-ux-tailwind-theme/theme.css"; */
-@import "./src/theme.css";
+@import "../dist/theme.css" layer(theme);
 
 /* disable Tailwind's container */
 @source not inline("container");
