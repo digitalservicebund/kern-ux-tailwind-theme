@@ -16,7 +16,7 @@ export const themeVariableNamesByTokenCategory: Record<
   fontFamilies: ({ label }) => [`--font-kern-${label}`],
   fontSizes: ({ label }) => [`--text-kern-${label}`],
   fontWeights: ({ label }) => [`--font-weight-kern-${label}`],
-  lineHeights: ({ label }) => [`--text-kern-${label}--line-height`],
+  lineHeights: ({ label }) => [`--leading-${label}`, `--text-kern-${label}--line-height`],
   otherMetrics: ({ label }) => [`--spacing-kern-${label}`],
   shadowElevations: ({ label }) => [`--shadow-kern-elevation-${label}`],
   sizes: ({ label }) => [`--spacing-kern-${label}`], // TODO
