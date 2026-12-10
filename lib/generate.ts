@@ -19,9 +19,13 @@ export const themeVariableNamesByTokenCategory: Record<
   lineHeights: ({ label }) => [`--leading-${label}`, `--text-kern-${label}--line-height`],
   otherMetrics: ({ label }) => [`--spacing-kern-${label}`],
   shadowElevations: ({ label }) => [`--shadow-kern-elevation-${label}`],
-  sizes: ({ label }) => [`--spacing-kern-${label}`], // TODO
+  sizes: ({ label }) => [`--spacing-kern-${label}`],
   spacings: ({ label }) => [`--spacing-kern-${label}`, `--spacing-kern-space-${label}`],
-  typographyWidths: ({ label }) => [`--spacing-kern-${label}`], // TODO
+  typographyWidths: ({ label }) => [`--spacing-kern-${label}`],
+};
+
+export type GenerateOptions = {
+  overrideDefaultThemeVariables?: boolean;
 };
 
 /**
@@ -31,7 +35,10 @@ export const themeVariableNamesByTokenCategory: Record<
  * theme variables, but only introduces new ones, always with the "kern-"
  * prefix (e.g., `--spacing-kern-default`).
  */
-export function generateTailwindTheme(tokens: KERNTokensByCategory) {
+export function generateTailwindTheme(
+  tokens: KERNTokensByCategory,
+  { overrideDefaultThemeVariables = false }: GenerateOptions = {},
+) {
   const root = postcss.root();
 
   const theme = postcss.atRule({
@@ -46,10 +53,16 @@ export function generateTailwindTheme(tokens: KERNTokensByCategory) {
 
   // Colors
   theme.append(postcss.comment({ text: "Colors" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--color");
+  }
   appendThemeVariablesForTokens(theme, tokens, "colors");
 
   // Spacings
   theme.append(postcss.comment({ text: "Spacings" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--spacing");
+  }
   appendThemeVariablesForTokens(theme, tokens, "spacings");
   appendThemeVariablesForTokens(theme, tokens, "dimensions");
   appendThemeVariablesForTokens(theme, tokens, "sizes");
@@ -60,37 +73,65 @@ export function generateTailwindTheme(tokens: KERNTokensByCategory) {
 
   // Font Families
   theme.append(postcss.comment({ text: "Font Families" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--font");
+  }
   appendThemeVariablesForTokens(theme, tokens, "fontFamilies");
 
   // Font Sizes
   theme.append(postcss.comment({ text: "Font Sizes" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--text");
+  }
   appendThemeVariablesForTokens(theme, tokens, "fontSizes");
 
   // Font Weights
   theme.append(postcss.comment({ text: "Font Weights" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--font-weight");
+  }
   appendThemeVariablesForTokens(theme, tokens, "fontWeights");
 
   // Line Heights
   theme.append(postcss.comment({ text: "Line Heights" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--leading");
+  }
   appendThemeVariablesForTokens(theme, tokens, "lineHeights");
 
   // Border Radiuses
   theme.append(postcss.comment({ text: "Border Radiuses" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--radius");
+  }
   appendThemeVariablesForTokens(theme, tokens, "borderRadiuses");
 
   // Border Widths
   theme.append(postcss.comment({ text: "Border Widths" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--border-width");
+  }
   appendThemeVariablesForTokens(theme, tokens, "borderWidths");
 
   // Shadows
   theme.append(postcss.comment({ text: "Shadows" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--shadow");
+  }
   appendThemeVariablesForTokens(theme, tokens, "shadowElevations");
 
   // Breakpoints
   theme.append(postcss.comment({ text: "Breakpoints" }));
+  if (overrideDefaultThemeVariables) {
+    appendThemeNamespaceReset(theme, "--breakpoint");
+  }
   appendThemeVariablesForBreakpoints(theme);
 
   return root.toString();
+}
+
+function appendThemeVariable(theme: postcss.Container, name: string, value: string) {
+  theme.append(postcss.decl({ prop: name, value }));
 }
 
 function appendThemeVariablesForTokens(
@@ -101,23 +142,18 @@ function appendThemeVariablesForTokens(
   const variableNamesFunction = themeVariableNamesByTokenCategory[category];
   for (const token of tokens[category]) {
     for (const variableName of variableNamesFunction(token)) {
-      theme.append(
-        postcss.decl({
-          prop: variableName,
-          value: `var(${token.cssVariableName})`,
-        }),
-      );
+      const value = `var(${token.cssVariableName})`;
+      appendThemeVariable(theme, variableName, value);
     }
   }
 }
 
 function appendThemeVariablesForBreakpoints(theme: postcss.Container) {
   for (const [name, value] of Object.entries(kernBreakpoints)) {
-    theme.append(
-      postcss.decl({
-        prop: `--breakpoint-kern-${name}`,
-        value,
-      }),
-    );
+    appendThemeVariable(theme, `--breakpoint-kern-${name}`, value);
   }
+}
+
+function appendThemeNamespaceReset(theme: postcss.Container, namespace: string) {
+  appendThemeVariable(theme, `${namespace}-*`, "initial");
 }
