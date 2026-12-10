@@ -18,7 +18,7 @@ This theme defines a Tailwind [theme variable][tailwind-theme] for KERN's design
 
 This enables the use of KERN spacings in utility classes such as `p-kern-default` ([padding][tailwind-padding]) and `ms-kern-small` ([inline-start margin][tailwind-margin]), for example.
 
-By default, this theme is purely additive, keeping the variables from Tailwind's [default theme][tailwind-default-theme] as-is. As an alternative, a separate `override` version of the theme is provided as well (see [*Overriding the Default Theme*](#overriding-the-default-theme) below).
+By default, this theme is purely additive, keeping the variables from Tailwind's [default theme][tailwind-default-theme] as-is. As an alternative, a separate `override` version of the theme is provided as well (see [_Overriding the Default Theme_](#overriding-the-default-theme) below).
 
 [tailwind-theme]: https://tailwindcss.com/docs/theme
 [kern-colors]: https://www.kern-ux.de/design-system/foundations/farbe/
