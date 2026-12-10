@@ -21,7 +21,8 @@
     "lint:fix": "oxlint --fix",
     "format": "oxfmt --check",
     "format:check": "oxfmt",
-    "test": "node --test"
+    "test": "node --test",
+    "test:watch": "node --test --watch"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
