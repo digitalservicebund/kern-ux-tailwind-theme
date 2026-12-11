@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["node", "unicorn"],
+  "options": {
+    "maxWarnings": 0
+  },
+  "env": {
+    "builtin": true,
+    "es2024": true
+  },
+  "categories": {
+    "correctness": "warn",
+    "suspicious": "warn"
+  }
+}

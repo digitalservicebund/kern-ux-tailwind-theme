@@ -2,24 +2,39 @@
   "name": "@digitalservicebund/kern-ux-tailwind-theme",
   "version": "0.0.0-development",
   "description": "Tailwind v4+ theme using KERN UX tokens",
-  "scripts": {
-    "build": "cp src/theme.css package.json README.md dist",
-    "dev": "npx @tailwindcss/cli -i ./styles.css -o output.css --watch",
-    "test": "./test"
-  },
+  "keywords": [],
+  "homepage": "https://github.com/digitalservicebund/kern-ux-tailwind-theme#readme",
+  "license": "MIT",
+  "author": "Joschka de Cuveland <joschka.decuveland@digitalservice.bund.de>",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/digitalservicebund/kern-ux-tailwind-theme.git"
   },
-  "keywords": [],
-  "author": "Joschka de Cuveland <joschka.decuveland@digitalservice.bund.de>",
-  "license": "MIT",
-  "homepage": "https://github.com/digitalservicebund/kern-ux-tailwind-theme#readme",
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts",
+    "dev": "concurrently --kill-others --names theme,css \"npm:dev:theme\" \"npm:dev:css\"",
+    "dev:theme": "node --watch --watch-preserve-output build.ts",
+    "dev:css": "tailwindcss -i ./playground/styles.css -o ./playground/output.css --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt --check",
+    "format:check": "oxfmt",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@tailwindcss/cli": "^4.3.5",
-    "lefthook": "^2.2.4"
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
+    "lefthook": "^2.2.4",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "postcss": "^8.5.34",
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "@kern-ux/native": "^2.9.0",

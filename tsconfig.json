@@ -1,0 +1,13 @@
+{
+  "include": ["build.ts", "lib"],
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "types": ["@types/node"],
+    "verbatimModuleSyntax": true
+  }
+}
