@@ -86,10 +86,10 @@ This section walks through the variables defined by this theme and how they rela
 
 This theme exposes all of KERN's color tokens (`--kern-color-*`), including [generic][kern-color-generic], [semantic][kern-color-semantic] and [contextual][kern-color-contextual] ones.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>bg-<b>kern-darkblue-500</b></code> | <code>background-color: var(<b>--kern-color-darkblue-500</b>);</code> |
-| <code>text-<b>kern-action-default</b></code> | <code>color: var(<b>--kern-color-action-default</b>);</code> |
+| Example Class                                            | CSS                                                                           |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| <code>bg-<b>kern-darkblue-500</b></code>                 | <code>background-color: var(<b>--kern-color-darkblue-500</b>);</code>         |
+| <code>text-<b>kern-action-default</b></code>             | <code>color: var(<b>--kern-color-action-default</b>);</code>                  |
 | <code>border-<b>kern-layout-border-contextual</b></code> | <code>border-color: var(<b>--kern-color-layout-border-contextual</b>);</code> |
 
 [kern-color-generic]: https://www.kern-ux.de/design-system/foundations/farbe/generisch
@@ -100,40 +100,39 @@ This theme exposes all of KERN's color tokens (`--kern-color-*`), including [gen
 
 All of the KERN [space and dimension tokens][kern-space] (`--kern-metric-space-*`, `--kern-metric-dimension-*`) are mapped to Tailwind `--spacing-*` variables, making it possible to use them for paddings, margins, max widths, and so on.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>p-<b>kern-space-small</b></code> | <code>padding: var(<b>--kern-metric-space-small</b>);</code> |
+| Example Class                                 | CSS                                                               |
+| --------------------------------------------- | ----------------------------------------------------------------- |
+| <code>p-<b>kern-space-small</b></code>        | <code>padding: var(<b>--kern-metric-space-small</b>);</code>      |
 | <code>w-<b>kern-dimension-2x-large</b></code> | <code>width: var(<b>--kern-metric-dimension-2x-large</b>);</code> |
 
 [kern-space]: https://www.kern-ux.de/design-system/foundations/groesse-und-abstaende
 
 The following additional (undocumented) size tokens are also exposed:
 
-| KERN Token | Theme Variable | Example |
-| ---------- | -------------- | ------- |
-| `--kern-metric-screen-size` | `--spacing-kern-screen-size` | `w-kern-screen-size` |
-| `--kern-typography-reading-width` | `--spacing-kern-reading-width` | `max-w-kern-reading-width` |
-| `--kern-0` … `--kern-1920` (numeric pixel scale) | `--spacing-kern-0` … `--spacing-kern-1920` | `gap-kern-24` |
+| KERN Token                                                                             | Theme Variable                                                                           | Example                                     |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------- |
+| `--kern-metric-screen-size`                                                            | `--spacing-kern-screen-size`                                                             | `w-kern-screen-size`                        |
+| `--kern-typography-reading-width`                                                      | `--spacing-kern-reading-width`                                                           | `max-w-kern-reading-width`                  |
+| `--kern-0` … `--kern-1920` (numeric pixel scale)                                       | `--spacing-kern-0` … `--spacing-kern-1920`                                               | `gap-kern-24`                               |
 | `--kern-metric-baseline-*-padding-top`, <br> `--kern-metric-baseline-*-padding-bottom` | `--spacing-kern-baseline-*-padding-top`, <br> `--spacing-kern-baseline-*-padding-bottom` | `pt-kern-baseline-body-default-padding-top` |
-
 
 #### Space Token Shorthands
 
 For convenience, the `--kern-metric-space-*` tokens are also mapped to spacing variables without `-space-`:
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>p-<b>kern-small</b></code> | <code>padding: var(<b>--kern-metric-space-small</b>);</code> |
+| Example Class                     | CSS                                                             |
+| --------------------------------- | --------------------------------------------------------------- |
+| <code>p-<b>kern-small</b></code>  | <code>padding: var(<b>--kern-metric-space-small</b>);</code>    |
 | <code>mt-<b>kern-large</b></code> | <code>margin-top: var(<b>--kern-metric-space-large</b>);</code> |
 
 ### Breakpoints
 
 The theme enables you to use [KERN breakpoints][kern-breakpoint] for [responsive variants][tailwind-responsive] of utility classes.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code><b>kern-md:</b>w-kern-dimension-large</code> | <code>@media (<b>width >= 768px</b>) { width: var(--kern-metric-dimension-large); }</code> |
-| <code><b>max-kern-lg:</b>w-kern-dimension-small</code> | <code>@media (<b>width < 992px</b>) { width: var(--kern-metric-dimension-small); }</code> |
+| Example Class                                          | CSS                                                                                        |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| <code><b>kern-md:</b>w-kern-dimension-large</code>     | <code>@media (<b>width >= 768px</b>) { width: var(--kern-metric-dimension-large); }</code> |
+| <code><b>max-kern-lg:</b>w-kern-dimension-small</code> | <code>@media (<b>width < 992px</b>) { width: var(--kern-metric-dimension-small); }</code>  |
 
 [kern-breakpoint]: https://www.kern-ux.de/design-system/foundations/layout#breakpoints
 [tailwind-responsive]: https://tailwindcss.com/docs/responsive-design
@@ -142,9 +141,9 @@ The theme enables you to use [KERN breakpoints][kern-breakpoint] for [responsive
 
 KERN's [border tokens][kern-border] (`--kern-metric-border-width-*`, `--kern-metric-border-radius-*`) are mapped to `--border-width-*` and `--radius-*` theme variables, respectively.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>border-<b>kern-light</b></code> | <code>border-width: var(<b>--kern-metric-border-width-light</b>);</code> |
+| Example Class                          | CSS                                                                        |
+| -------------------------------------- | -------------------------------------------------------------------------- |
+| <code>border-<b>kern-light</b></code>  | <code>border-width: var(<b>--kern-metric-border-width-light</b>);</code>   |
 | <code>rounded-<b>kern-small</b></code> | <code>border-radius: var(<b>--kern-metric-border-radius-small</b>);</code> |
 
 [kern-border]: https://www.kern-ux.de/design-system/foundations/groesse-und-abstaende#border-token
@@ -162,9 +161,9 @@ This theme defines variables for most typography-related KERN tokens.
 
 KERN defines [semantic font family tokens][kern-font-family] like the `--kern-typography-font-family-default` token, as well as concrete tokens for its [chosen (Fira-family) brand fonts][kern-brand-font]. This theme exposes both.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>font-<b>kern-default</b></code> | <code>font-family: var(<b>--kern-typography-font-family-default</b>);</code> |
+| Example Class                           | CSS                                                                            |
+| --------------------------------------- | ------------------------------------------------------------------------------ |
+| <code>font-<b>kern-default</b></code>   | <code>font-family: var(<b>--kern-typography-font-family-default</b>);</code>   |
 | <code>font-<b>kern-fira-sans</b></code> | <code>font-family: var(<b>--kern-typography-font-family-fira-sans</b>);</code> |
 | <code>font-<b>kern-fira-mono</b></code> | <code>font-family: var(<b>--kern-typography-font-family-fira-mono</b>);</code> |
 
@@ -175,11 +174,10 @@ KERN defines [semantic font family tokens][kern-font-family] like the `--kern-ty
 
 This theme exposes KERN's font size tokens, both the [typography scale][kern-typography-scale] (`--kern-font-size-*`) and [semantic font sizes][kern-semantic-font-size] (`--kern-typography-font-size-*`). For the latter, the theme automatically applies the corresponding KERN-defined line height (see below), where KERN defines one (all semantic font sizes except `small-static`).
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>text-<b>kern-40</b></code> | <code>font-size: var(<b>--kern-font-size-40</b>);</code> |
+| Example Class                                   | CSS                                                                                                                                                                            |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <code>text-<b>kern-40</b></code>                | <code>font-size: var(<b>--kern-font-size-40</b>);</code>                                                                                                                       |
 | <code>text-<b>kern-2x-large-adaptive</b></code> | <code>font-size: var(<b>--kern-typography-font-size-2x-large-adaptive</b>);</code> <br> <code>line-height: var(<b>--kern-typography-line-height-2x-large-adaptive</b>);</code> |
-
 
 [kern-typography-scale]: https://www.kern-ux.de/design-system/foundations/typografie#typografieskala
 [kern-semantic-font-size]: https://www.kern-ux.de/design-system/foundations/typografie#schriftgr%C3%B6%C3%9Fen
@@ -188,11 +186,11 @@ This theme exposes KERN's font size tokens, both the [typography scale][kern-typ
 
 KERN's [font weight tokens][kern-font-weight] are also available, including the semantic ones for specific text components (`heading-default`, `body-strong`, `label-subtle`, etc.).
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>font-<b>kern-regular</b></code> | <code>font-weight: var(<b>--kern-typography-font-weight-regular</b>);</code> |
-| <code>font-<b>kern-medium</b></code> | <code>font-weight: var(<b>--kern-typography-font-weight-medium</b>);</code> |
-| <code>font-<b>kern-semi-bold</b></code> | <code>font-weight: var(<b>--kern-typography-font-weight-semi-bold</b>);</code> |
+| Example Class                             | CSS                                                                              |
+| ----------------------------------------- | -------------------------------------------------------------------------------- |
+| <code>font-<b>kern-regular</b></code>     | <code>font-weight: var(<b>--kern-typography-font-weight-regular</b>);</code>     |
+| <code>font-<b>kern-medium</b></code>      | <code>font-weight: var(<b>--kern-typography-font-weight-medium</b>);</code>      |
+| <code>font-<b>kern-semi-bold</b></code>   | <code>font-weight: var(<b>--kern-typography-font-weight-semi-bold</b>);</code>   |
 | <code>font-<b>kern-body-strong</b></code> | <code>font-weight: var(<b>--kern-typography-font-weight-body-strong</b>);</code> |
 
 [kern-font-weight]: https://www.kern-ux.de/design-system/foundations/typografie#schriftschnitte
@@ -201,11 +199,10 @@ KERN's [font weight tokens][kern-font-weight] are also available, including the 
 
 To allow use of the KERN [line height tokens][kern-line-height] independently from the semantic font sizes (see above), the theme also defines variables for use with the Tailwind `leading-*` utility:
 
-| Example Class | CSS |
-| ------------- | --- |
+| Example Class                                   | CSS                                                                                 |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------- |
 | <code>leading-<b>kern-large-adaptive</b></code> | <code>line-height: var(<b>--kern-typography-line-height-large-adaptive</b>);</code> |
-| <code>leading-<b>kern-medium-static</b></code> | <code>line-height: var(<b>--kern-typography-line-height-medium-static</b>);</code> |
-
+| <code>leading-<b>kern-medium-static</b></code>  | <code>line-height: var(<b>--kern-typography-line-height-medium-static</b>);</code>  |
 
 [kern-line-height]: https://www.kern-ux.de/design-system/foundations/typografie#zeilenabst%C3%A4nde
 
@@ -213,8 +210,16 @@ To allow use of the KERN [line height tokens][kern-line-height] independently fr
 
 KERN defines an (undocumented) set of `box-shadow` variants ("shadow elevations"). These are exposed for use with the Tailwind `shadow-*` utility.
 
-| Example Class | CSS |
-| ------------- | --- |
-| <code>shadow-<b>kern-elevation-low</b></code> | <code>box-shadow: var(<b>--kern-shadow-elevation-low</b>);</code> |
+| Example Class                                     | CSS                                                                   |
+| ------------------------------------------------- | --------------------------------------------------------------------- |
+| <code>shadow-<b>kern-elevation-low</b></code>     | <code>box-shadow: var(<b>--kern-shadow-elevation-low</b>);</code>     |
 | <code>shadow-<b>kern-elevation-default</b></code> | <code>box-shadow: var(<b>--kern-shadow-elevation-default</b>);</code> |
-| <code>shadow-<b>kern-elevation-high</b></code> | <code>box-shadow: var(<b>--kern-shadow-elevation-high</b>);</code> |
+| <code>shadow-<b>kern-elevation-high</b></code>    | <code>box-shadow: var(<b>--kern-shadow-elevation-high</b>);</code>    |
+
+## Contributing
+
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+## License
+
+This is an open-source project distributed under the terms of the MIT License. See the [LICENSE](./LICENSE) file for details.

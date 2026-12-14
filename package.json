@@ -14,6 +14,8 @@
   "scripts": {
     "build": "node build.ts",
     "dev": "vite playground",
+    "lefthook:install": "lefthook install",
+    "lefthook:run": "lefthook run pre-commit",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
