@@ -1,16 +1,12 @@
-@layer theme, base, utilities;
+@layer theme, base, components, utilities;
 
-/* KERN UX */
-@import "@kern-ux/native/dist/fonts/fira-sans.css" layer(base);
-@import "@kern-ux/native/dist/kern.css" layer(base);
-
-/* Tailwind without preflight (normalize) */
+/* Import Tailwind without Preflight to avoid clashes with KERN */
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
 
-/* use the KERN UX theme */
-/* @import "@digitalservicebund/kern-ux-tailwind-theme/theme.css"; */
-@import "../dist/theme.css" layer(theme);
+/* KERN */
+@import "@kern-ux/native/dist/fonts/fira-sans.css" layer(base);
+@import "@kern-ux/native/dist/kern.css" layer(base);
 
-/* disable Tailwind's container */
-@source not inline("container");
+/* KERN Tailwind Theme */
+@import "@digitalservicebund/kern-ux-tailwind-theme/dist/theme.css" layer(theme);
