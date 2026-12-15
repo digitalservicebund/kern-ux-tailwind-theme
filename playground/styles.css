@@ -9,4 +9,4 @@
 @import "@kern-ux/native/dist/kern.css" layer(base);
 
 /* KERN Tailwind Theme */
-@import "@digitalservicebund/kern-ux-tailwind-theme/dist/theme.css" layer(theme);
+@import "@digitalservicebund/kern-ux-tailwind-theme/theme.css" layer(theme);

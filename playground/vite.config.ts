@@ -11,7 +11,7 @@ import { generateTailwindTheme } from "../lib/generate.ts";
  */
 function themeBuildPlugin(): Plugin {
   const importRegex =
-    /@import\s+["']@digitalservicebund\/kern-ux-tailwind-theme\/dist\/theme\.css["']\s*(?:layer\(theme\)\s*)?;/;
+    /@import\s+["']@digitalservicebund\/kern-ux-tailwind-theme\/theme\.css["']\s*(?:layer\(theme\)\s*)?;/;
 
   return {
     name: "@digitalservicebund/kern-ux-tailwind-theme/playground-theme-build",

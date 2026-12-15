@@ -44,7 +44,7 @@ In your Tailwind CSS file, import Tailwind, KERN and this theme as in the follow
 @import "@kern-ux/native/dist/kern.css" layer(base);
 
 /* KERN Tailwind Theme */
-@import "@digitalservicebund/kern-ux-tailwind-theme/dist/theme.css" layer(theme);
+@import "@digitalservicebund/kern-ux-tailwind-theme/theme.css" layer(theme);
 ```
 
 **Avoid importing Tailwind's [Preflight][preflight] styles** as they conflict with KERN's global styles. (This incompatibility might be [fixed in the future][kern-global-styles-issue].)
@@ -58,7 +58,7 @@ In KERN-only projects, you might want to prevent the use of tokens from Tailwind
 
 ```css
 /* Removes default theme colors, spacings, etc. */
-@import "@digitalservicebund/kern-ux-tailwind-theme/dist/theme.override.css" layer(theme);
+@import "@digitalservicebund/kern-ux-tailwind-theme/theme.override.css" layer(theme);
 ```
 
 This will make the default theme variables in the following namespaces unavailable:
