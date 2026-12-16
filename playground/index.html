@@ -1,18 +1,1346 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-kern-theme="light">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>kern-ux-tailwind-theme playground</title>
   </head>
-  <body>
-    <h1 class="kern-heading-display">Manual Testing Playground</h1>
-    <p
-      class="kern-heading-display text-kern-red-650 kern-md:text-kern-darkblue-300 text-kern-adaptive-2x-large w-dimension-2x-small"
-    >
-      TEST
-    </p>
-    <p class="text-kern-80">.text-kern-80</p>
+  <body class="bg-kern-layout-background-default text-kern-layout-text-default">
+    <main class="kern-container gap-kern-5x-large py-kern-3x-large flex flex-col">
+      <header class="gap-kern-default flex flex-col">
+        <p class="kern-preline">kern-ux-tailwind-theme</p>
+        <h1 class="kern-heading-display">Playground</h1>
+        <p class="kern-body max-w-kern-reading-width">
+          This page showcases the Tailwind theme variables generated from the KERN design tokens.
+          Hover over a swatch or sample to see the utility class used.
+        </p>
+        <div class="gap-kern-small flex flex-wrap items-center">
+          <button
+            type="button"
+            class="kern-btn kern-btn--secondary"
+            onclick="
+              const root = document.documentElement;
+              root.dataset.kernTheme = root.dataset.kernTheme === 'dark' ? 'light' : 'dark';
+            "
+          >
+            <span class="kern-label">Toggle light / dark theme</span>
+          </button>
+        </div>
+        <nav aria-label="Sections">
+          <ul
+            class="kern-body gap-x-kern-large gap-y-kern-x-small ps-kern-none flex list-none flex-wrap"
+          >
+            <li><a class="kern-link" href="#colors">Colors</a></li>
+            <li><a class="kern-link" href="#spacings">Spacings &amp; Dimensions</a></li>
+            <li><a class="kern-link" href="#breakpoints">Breakpoints</a></li>
+            <li><a class="kern-link" href="#borders">Border Width &amp; Radiuses</a></li>
+            <li><a class="kern-link" href="#typography">Typography</a></li>
+            <li><a class="kern-link" href="#shadows">Shadows</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Colors -->
+      <section id="colors" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Colors</h2>
+
+        <h3 class="kern-heading-small">Generic</h3>
+        <div class="overflow-x-auto">
+          <div
+            class="min-w-kern-768 gap-kern-2x-small grid grid-cols-[10rem_repeat(20,minmax(0,1fr))]"
+          >
+            <div class="contents">
+              <code class="text-kern-12 self-center">darkblue</code>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-025"
+                title="bg-kern-darkblue-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-050"
+                title="bg-kern-darkblue-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-100"
+                title="bg-kern-darkblue-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-150"
+                title="bg-kern-darkblue-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-200"
+                title="bg-kern-darkblue-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-250"
+                title="bg-kern-darkblue-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-300"
+                title="bg-kern-darkblue-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-350"
+                title="bg-kern-darkblue-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-400"
+                title="bg-kern-darkblue-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-450"
+                title="bg-kern-darkblue-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-500"
+                title="bg-kern-darkblue-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-550"
+                title="bg-kern-darkblue-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-600"
+                title="bg-kern-darkblue-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-650"
+                title="bg-kern-darkblue-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-700"
+                title="bg-kern-darkblue-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-750"
+                title="bg-kern-darkblue-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-800"
+                title="bg-kern-darkblue-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-850"
+                title="bg-kern-darkblue-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-900"
+                title="bg-kern-darkblue-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-darkblue-950"
+                title="bg-kern-darkblue-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">lightblue</code>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-025"
+                title="bg-kern-lightblue-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-050"
+                title="bg-kern-lightblue-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-100"
+                title="bg-kern-lightblue-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-150"
+                title="bg-kern-lightblue-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-200"
+                title="bg-kern-lightblue-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-250"
+                title="bg-kern-lightblue-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-300"
+                title="bg-kern-lightblue-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-350"
+                title="bg-kern-lightblue-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-400"
+                title="bg-kern-lightblue-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-450"
+                title="bg-kern-lightblue-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-500"
+                title="bg-kern-lightblue-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-550"
+                title="bg-kern-lightblue-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-600"
+                title="bg-kern-lightblue-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-650"
+                title="bg-kern-lightblue-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-700"
+                title="bg-kern-lightblue-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-750"
+                title="bg-kern-lightblue-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-800"
+                title="bg-kern-lightblue-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-850"
+                title="bg-kern-lightblue-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-900"
+                title="bg-kern-lightblue-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-lightblue-950"
+                title="bg-kern-lightblue-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">turquois</code>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-025"
+                title="bg-kern-turquois-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-050"
+                title="bg-kern-turquois-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-100"
+                title="bg-kern-turquois-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-150"
+                title="bg-kern-turquois-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-200"
+                title="bg-kern-turquois-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-250"
+                title="bg-kern-turquois-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-300"
+                title="bg-kern-turquois-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-350"
+                title="bg-kern-turquois-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-400"
+                title="bg-kern-turquois-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-450"
+                title="bg-kern-turquois-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-500"
+                title="bg-kern-turquois-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-550"
+                title="bg-kern-turquois-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-600"
+                title="bg-kern-turquois-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-650"
+                title="bg-kern-turquois-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-700"
+                title="bg-kern-turquois-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-750"
+                title="bg-kern-turquois-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-800"
+                title="bg-kern-turquois-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-850"
+                title="bg-kern-turquois-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-900"
+                title="bg-kern-turquois-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-turquois-950"
+                title="bg-kern-turquois-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">green</code>
+              <div class="h-kern-space-x-large bg-kern-green-025" title="bg-kern-green-025"></div>
+              <div class="h-kern-space-x-large bg-kern-green-050" title="bg-kern-green-050"></div>
+              <div class="h-kern-space-x-large bg-kern-green-100" title="bg-kern-green-100"></div>
+              <div class="h-kern-space-x-large bg-kern-green-150" title="bg-kern-green-150"></div>
+              <div class="h-kern-space-x-large bg-kern-green-200" title="bg-kern-green-200"></div>
+              <div class="h-kern-space-x-large bg-kern-green-250" title="bg-kern-green-250"></div>
+              <div class="h-kern-space-x-large bg-kern-green-300" title="bg-kern-green-300"></div>
+              <div class="h-kern-space-x-large bg-kern-green-350" title="bg-kern-green-350"></div>
+              <div class="h-kern-space-x-large bg-kern-green-400" title="bg-kern-green-400"></div>
+              <div class="h-kern-space-x-large bg-kern-green-450" title="bg-kern-green-450"></div>
+              <div class="h-kern-space-x-large bg-kern-green-500" title="bg-kern-green-500"></div>
+              <div class="h-kern-space-x-large bg-kern-green-550" title="bg-kern-green-550"></div>
+              <div class="h-kern-space-x-large bg-kern-green-600" title="bg-kern-green-600"></div>
+              <div class="h-kern-space-x-large bg-kern-green-650" title="bg-kern-green-650"></div>
+              <div class="h-kern-space-x-large bg-kern-green-700" title="bg-kern-green-700"></div>
+              <div class="h-kern-space-x-large bg-kern-green-750" title="bg-kern-green-750"></div>
+              <div class="h-kern-space-x-large bg-kern-green-800" title="bg-kern-green-800"></div>
+              <div class="h-kern-space-x-large bg-kern-green-850" title="bg-kern-green-850"></div>
+              <div class="h-kern-space-x-large bg-kern-green-900" title="bg-kern-green-900"></div>
+              <div class="h-kern-space-x-large bg-kern-green-950" title="bg-kern-green-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">limette</code>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-025"
+                title="bg-kern-limette-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-050"
+                title="bg-kern-limette-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-100"
+                title="bg-kern-limette-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-150"
+                title="bg-kern-limette-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-200"
+                title="bg-kern-limette-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-250"
+                title="bg-kern-limette-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-300"
+                title="bg-kern-limette-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-350"
+                title="bg-kern-limette-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-400"
+                title="bg-kern-limette-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-450"
+                title="bg-kern-limette-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-500"
+                title="bg-kern-limette-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-550"
+                title="bg-kern-limette-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-600"
+                title="bg-kern-limette-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-650"
+                title="bg-kern-limette-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-700"
+                title="bg-kern-limette-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-750"
+                title="bg-kern-limette-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-800"
+                title="bg-kern-limette-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-850"
+                title="bg-kern-limette-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-900"
+                title="bg-kern-limette-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-limette-950"
+                title="bg-kern-limette-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">yellow</code>
+              <div class="h-kern-space-x-large bg-kern-yellow-025" title="bg-kern-yellow-025"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-050" title="bg-kern-yellow-050"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-100" title="bg-kern-yellow-100"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-150" title="bg-kern-yellow-150"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-200" title="bg-kern-yellow-200"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-250" title="bg-kern-yellow-250"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-300" title="bg-kern-yellow-300"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-350" title="bg-kern-yellow-350"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-400" title="bg-kern-yellow-400"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-450" title="bg-kern-yellow-450"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-500" title="bg-kern-yellow-500"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-550" title="bg-kern-yellow-550"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-600" title="bg-kern-yellow-600"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-650" title="bg-kern-yellow-650"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-700" title="bg-kern-yellow-700"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-750" title="bg-kern-yellow-750"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-800" title="bg-kern-yellow-800"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-850" title="bg-kern-yellow-850"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-900" title="bg-kern-yellow-900"></div>
+              <div class="h-kern-space-x-large bg-kern-yellow-950" title="bg-kern-yellow-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">orange</code>
+              <div class="h-kern-space-x-large bg-kern-orange-025" title="bg-kern-orange-025"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-050" title="bg-kern-orange-050"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-100" title="bg-kern-orange-100"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-150" title="bg-kern-orange-150"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-200" title="bg-kern-orange-200"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-250" title="bg-kern-orange-250"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-300" title="bg-kern-orange-300"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-350" title="bg-kern-orange-350"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-400" title="bg-kern-orange-400"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-450" title="bg-kern-orange-450"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-500" title="bg-kern-orange-500"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-550" title="bg-kern-orange-550"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-600" title="bg-kern-orange-600"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-650" title="bg-kern-orange-650"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-700" title="bg-kern-orange-700"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-750" title="bg-kern-orange-750"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-800" title="bg-kern-orange-800"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-850" title="bg-kern-orange-850"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-900" title="bg-kern-orange-900"></div>
+              <div class="h-kern-space-x-large bg-kern-orange-950" title="bg-kern-orange-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">red</code>
+              <div class="h-kern-space-x-large bg-kern-red-025" title="bg-kern-red-025"></div>
+              <div class="h-kern-space-x-large bg-kern-red-050" title="bg-kern-red-050"></div>
+              <div class="h-kern-space-x-large bg-kern-red-100" title="bg-kern-red-100"></div>
+              <div class="h-kern-space-x-large bg-kern-red-150" title="bg-kern-red-150"></div>
+              <div class="h-kern-space-x-large bg-kern-red-200" title="bg-kern-red-200"></div>
+              <div class="h-kern-space-x-large bg-kern-red-250" title="bg-kern-red-250"></div>
+              <div class="h-kern-space-x-large bg-kern-red-300" title="bg-kern-red-300"></div>
+              <div class="h-kern-space-x-large bg-kern-red-350" title="bg-kern-red-350"></div>
+              <div class="h-kern-space-x-large bg-kern-red-400" title="bg-kern-red-400"></div>
+              <div class="h-kern-space-x-large bg-kern-red-450" title="bg-kern-red-450"></div>
+              <div class="h-kern-space-x-large bg-kern-red-500" title="bg-kern-red-500"></div>
+              <div class="h-kern-space-x-large bg-kern-red-550" title="bg-kern-red-550"></div>
+              <div class="h-kern-space-x-large bg-kern-red-600" title="bg-kern-red-600"></div>
+              <div class="h-kern-space-x-large bg-kern-red-650" title="bg-kern-red-650"></div>
+              <div class="h-kern-space-x-large bg-kern-red-700" title="bg-kern-red-700"></div>
+              <div class="h-kern-space-x-large bg-kern-red-750" title="bg-kern-red-750"></div>
+              <div class="h-kern-space-x-large bg-kern-red-800" title="bg-kern-red-800"></div>
+              <div class="h-kern-space-x-large bg-kern-red-850" title="bg-kern-red-850"></div>
+              <div class="h-kern-space-x-large bg-kern-red-900" title="bg-kern-red-900"></div>
+              <div class="h-kern-space-x-large bg-kern-red-950" title="bg-kern-red-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">violet</code>
+              <div class="h-kern-space-x-large bg-kern-violet-025" title="bg-kern-violet-025"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-050" title="bg-kern-violet-050"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-100" title="bg-kern-violet-100"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-150" title="bg-kern-violet-150"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-200" title="bg-kern-violet-200"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-250" title="bg-kern-violet-250"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-300" title="bg-kern-violet-300"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-350" title="bg-kern-violet-350"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-400" title="bg-kern-violet-400"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-450" title="bg-kern-violet-450"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-500" title="bg-kern-violet-500"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-550" title="bg-kern-violet-550"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-600" title="bg-kern-violet-600"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-650" title="bg-kern-violet-650"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-700" title="bg-kern-violet-700"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-750" title="bg-kern-violet-750"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-800" title="bg-kern-violet-800"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-850" title="bg-kern-violet-850"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-900" title="bg-kern-violet-900"></div>
+              <div class="h-kern-space-x-large bg-kern-violet-950" title="bg-kern-violet-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">grey</code>
+              <div class="h-kern-space-x-large bg-kern-grey-025" title="bg-kern-grey-025"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-050" title="bg-kern-grey-050"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-100" title="bg-kern-grey-100"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-150" title="bg-kern-grey-150"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-200" title="bg-kern-grey-200"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-250" title="bg-kern-grey-250"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-300" title="bg-kern-grey-300"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-350" title="bg-kern-grey-350"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-400" title="bg-kern-grey-400"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-450" title="bg-kern-grey-450"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-500" title="bg-kern-grey-500"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-550" title="bg-kern-grey-550"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-600" title="bg-kern-grey-600"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-650" title="bg-kern-grey-650"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-700" title="bg-kern-grey-700"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-750" title="bg-kern-grey-750"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-800" title="bg-kern-grey-800"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-850" title="bg-kern-grey-850"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-900" title="bg-kern-grey-900"></div>
+              <div class="h-kern-space-x-large bg-kern-grey-950" title="bg-kern-grey-950"></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">neutral</code>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-025"
+                title="bg-kern-neutral-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-050"
+                title="bg-kern-neutral-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-100"
+                title="bg-kern-neutral-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-150"
+                title="bg-kern-neutral-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-200"
+                title="bg-kern-neutral-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-250"
+                title="bg-kern-neutral-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-300"
+                title="bg-kern-neutral-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-350"
+                title="bg-kern-neutral-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-400"
+                title="bg-kern-neutral-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-450"
+                title="bg-kern-neutral-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-500"
+                title="bg-kern-neutral-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-550"
+                title="bg-kern-neutral-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-600"
+                title="bg-kern-neutral-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-650"
+                title="bg-kern-neutral-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-700"
+                title="bg-kern-neutral-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-750"
+                title="bg-kern-neutral-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-800"
+                title="bg-kern-neutral-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-850"
+                title="bg-kern-neutral-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-900"
+                title="bg-kern-neutral-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-neutral-950"
+                title="bg-kern-neutral-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">brand-colorpalette-1</code>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-025"
+                title="bg-kern-brand-colorpalette-1-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-050"
+                title="bg-kern-brand-colorpalette-1-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-100"
+                title="bg-kern-brand-colorpalette-1-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-150"
+                title="bg-kern-brand-colorpalette-1-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-200"
+                title="bg-kern-brand-colorpalette-1-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-250"
+                title="bg-kern-brand-colorpalette-1-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-300"
+                title="bg-kern-brand-colorpalette-1-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-350"
+                title="bg-kern-brand-colorpalette-1-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-400"
+                title="bg-kern-brand-colorpalette-1-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-450"
+                title="bg-kern-brand-colorpalette-1-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-500"
+                title="bg-kern-brand-colorpalette-1-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-550"
+                title="bg-kern-brand-colorpalette-1-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-600"
+                title="bg-kern-brand-colorpalette-1-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-650"
+                title="bg-kern-brand-colorpalette-1-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-700"
+                title="bg-kern-brand-colorpalette-1-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-750"
+                title="bg-kern-brand-colorpalette-1-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-800"
+                title="bg-kern-brand-colorpalette-1-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-850"
+                title="bg-kern-brand-colorpalette-1-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-900"
+                title="bg-kern-brand-colorpalette-1-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-1-950"
+                title="bg-kern-brand-colorpalette-1-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">brand-colorpalette-2</code>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-025"
+                title="bg-kern-brand-colorpalette-2-025"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-050"
+                title="bg-kern-brand-colorpalette-2-050"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-100"
+                title="bg-kern-brand-colorpalette-2-100"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-150"
+                title="bg-kern-brand-colorpalette-2-150"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-200"
+                title="bg-kern-brand-colorpalette-2-200"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-250"
+                title="bg-kern-brand-colorpalette-2-250"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-300"
+                title="bg-kern-brand-colorpalette-2-300"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-350"
+                title="bg-kern-brand-colorpalette-2-350"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-400"
+                title="bg-kern-brand-colorpalette-2-400"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-450"
+                title="bg-kern-brand-colorpalette-2-450"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-500"
+                title="bg-kern-brand-colorpalette-2-500"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-550"
+                title="bg-kern-brand-colorpalette-2-550"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-600"
+                title="bg-kern-brand-colorpalette-2-600"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-650"
+                title="bg-kern-brand-colorpalette-2-650"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-700"
+                title="bg-kern-brand-colorpalette-2-700"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-750"
+                title="bg-kern-brand-colorpalette-2-750"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-800"
+                title="bg-kern-brand-colorpalette-2-800"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-850"
+                title="bg-kern-brand-colorpalette-2-850"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-900"
+                title="bg-kern-brand-colorpalette-2-900"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-brand-colorpalette-2-950"
+                title="bg-kern-brand-colorpalette-2-950"
+              ></div>
+            </div>
+            <div class="contents">
+              <code class="text-kern-12 self-center">black / white</code>
+              <div
+                class="h-kern-space-x-large bg-kern-black col-span-10"
+                title="bg-kern-black"
+              ></div>
+              <div
+                class="h-kern-space-x-large bg-kern-white border-kern-light border-kern-layout-border col-span-10 border-solid"
+                title="bg-kern-white"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">Semantic: Layout</h3>
+        <div class="kern-md:grid-cols-3 gap-kern-default grid grid-cols-1">
+          <div
+            class="bg-kern-layout-background-default p-kern-default border-kern-light border-kern-layout-border rounded-kern-default border-solid"
+          >
+            <p class="text-kern-layout-text-default">text-kern-layout-text-default</p>
+            <p class="text-kern-layout-text-muted">text-kern-layout-text-muted</p>
+            <code class="text-kern-12">bg-kern-layout-background-default</code>
+          </div>
+          <div
+            class="bg-kern-layout-background-level-1 p-kern-default border-kern-light border-kern-layout-border-level-1 rounded-kern-default border-solid"
+          >
+            <p class="text-kern-layout-text-default">text-kern-layout-text-default</p>
+            <p class="text-kern-layout-text-muted">text-kern-layout-text-muted</p>
+            <code class="text-kern-12">bg-kern-layout-background-level-1</code>
+          </div>
+          <div
+            class="bg-kern-layout-background-level-2 p-kern-default border-kern-light border-kern-layout-border-level-2 rounded-kern-default border-solid"
+          >
+            <p class="text-kern-layout-text-default">text-kern-layout-text-default</p>
+            <p class="text-kern-layout-text-muted">text-kern-layout-text-muted</p>
+            <code class="text-kern-12">bg-kern-layout-background-level-2</code>
+          </div>
+          <div class="bg-kern-layout-background-hued p-kern-default rounded-kern-default">
+            <p class="text-kern-layout-text-default">text-kern-layout-text-default</p>
+            <code class="text-kern-12">bg-kern-layout-background-hued</code>
+          </div>
+          <div class="bg-kern-layout-background-inverted p-kern-default rounded-kern-default">
+            <p class="text-kern-layout-text-inverse">text-kern-layout-text-inverse</p>
+            <code class="text-kern-12 text-kern-layout-text-inverse"
+              >bg-kern-layout-background-inverted</code
+            >
+          </div>
+          <div class="bg-kern-layout-background-overlay p-kern-default rounded-kern-default">
+            <p class="text-kern-layout-text-inverse">text-kern-layout-text-inverse</p>
+            <code class="text-kern-12 text-kern-layout-text-inverse"
+              >bg-kern-layout-background-overlay</code
+            >
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">Semantic: Action &amp; Form</h3>
+        <div class="gap-kern-default flex flex-wrap items-center">
+          <span
+            class="bg-kern-action-default text-kern-action-on-default px-kern-default py-kern-small rounded-kern-default"
+          >
+            bg-kern-action-default / text-kern-action-on-default
+          </span>
+          <span class="text-kern-action-default underline">text-kern-action-default</span>
+          <span class="text-kern-action-visited underline">text-kern-action-visited</span>
+          <span
+            class="outline-kern-action-focus-default px-kern-small rounded-kern-small outline-(length:--kern-metric-border-width-bold) outline-solid"
+          >
+            outline-kern-action-focus-default
+          </span>
+          <span
+            class="bg-kern-form-input-background border-kern-default border-kern-form-input-border px-kern-small py-kern-x-small rounded-kern-small border-solid"
+          >
+            bg-kern-form-input-background / border-kern-form-input-border
+          </span>
+        </div>
+
+        <h3 class="kern-heading-small">Semantic: Feedback</h3>
+        <div class="kern-md:grid-cols-2 kern-xl:grid-cols-5 gap-kern-default grid grid-cols-1">
+          <div
+            class="bg-kern-feedback-default-background border-s-kern-heavy border-kern-feedback-default p-kern-default border-solid"
+          >
+            <p class="kern-title text-kern-feedback-default">Default</p>
+            <code class="text-kern-12">bg-kern-feedback-default-background</code>
+          </div>
+          <div
+            class="bg-kern-feedback-info-background border-s-kern-heavy border-kern-feedback-info p-kern-default border-solid"
+          >
+            <p class="kern-title text-kern-feedback-info">Info</p>
+            <code class="text-kern-12">bg-kern-feedback-info-background</code>
+          </div>
+          <div
+            class="bg-kern-feedback-success-background border-s-kern-heavy border-kern-feedback-success p-kern-default border-solid"
+          >
+            <p class="kern-title text-kern-feedback-success">Success</p>
+            <code class="text-kern-12">bg-kern-feedback-success-background</code>
+          </div>
+          <div
+            class="bg-kern-feedback-warning-background border-s-kern-heavy border-kern-feedback-warning p-kern-default border-solid"
+          >
+            <p class="kern-title text-kern-feedback-warning">Warning</p>
+            <code class="text-kern-12">bg-kern-feedback-warning-background</code>
+          </div>
+          <div
+            class="bg-kern-feedback-danger-background border-s-kern-heavy border-kern-feedback-danger p-kern-default border-solid"
+          >
+            <p class="kern-title text-kern-feedback-danger">Danger</p>
+            <code class="text-kern-12">bg-kern-feedback-danger-background</code>
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">Semantic: Decorative</h3>
+        <div class="gap-kern-default flex flex-wrap">
+          <div
+            class="w-kern-dimension-7x-large h-kern-dimension-x-large bg-kern-decorative-brand-default"
+            title="bg-kern-decorative-brand-default"
+          ></div>
+          <div
+            class="w-kern-dimension-7x-large h-kern-dimension-x-large border-kern-bold border-kern-decorative-border-default border-solid"
+            title="border-kern-decorative-border-default"
+          ></div>
+          <div
+            class="w-kern-dimension-7x-large h-kern-dimension-x-large border-kern-bold border-kern-decorative-border-level-1 border-solid"
+            title="border-kern-decorative-border-level-1"
+          ></div>
+          <div
+            class="w-kern-dimension-7x-large h-kern-dimension-x-large border-kern-bold border-kern-decorative-border-level-2 border-solid"
+            title="border-kern-decorative-border-level-2"
+          ></div>
+        </div>
+
+        <h3 class="kern-heading-small">Contextual</h3>
+        <div
+          class="bg-kern-layout-background-default-contextual text-kern-layout-text-default-contextual border-kern-light border-kern-layout-border-contextual p-kern-large rounded-kern-default gap-kern-small flex flex-col border-solid"
+        >
+          <p>
+            text-kern-layout-text-default-contextual on bg-kern-layout-background-default-contextual
+          </p>
+          <p class="text-kern-layout-text-muted-contextual">
+            text-kern-layout-text-muted-contextual
+          </p>
+          <p class="text-kern-action-default-contextual underline">
+            text-kern-action-default-contextual
+          </p>
+          <div class="gap-kern-small flex flex-wrap">
+            <span
+              class="bg-kern-feedback-info-background-contextual text-kern-feedback-info-contextual px-kern-small"
+            >
+              info
+            </span>
+            <span
+              class="bg-kern-feedback-success-background-contextual text-kern-feedback-success-contextual px-kern-small"
+            >
+              success
+            </span>
+            <span
+              class="bg-kern-feedback-warning-background-contextual text-kern-feedback-warning-contextual px-kern-small"
+            >
+              warning
+            </span>
+            <span
+              class="bg-kern-feedback-danger-background-contextual text-kern-feedback-danger-contextual px-kern-small"
+            >
+              danger
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Spacings & Dimensions -->
+      <section id="spacings" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Spacings &amp; Dimensions</h2>
+
+        <h3 class="kern-heading-small">Space (<code>w-kern-space-*</code>)</h3>
+        <div class="gap-x-kern-default gap-y-kern-x-small grid grid-cols-[10rem_1fr] items-center">
+          <code class="text-kern-12">kern-space-2x-small</code>
+          <div class="h-kern-space-default w-kern-space-2x-small bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-x-small</code>
+          <div class="h-kern-space-default w-kern-space-x-small bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-small</code>
+          <div class="h-kern-space-default w-kern-space-small bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-default</code>
+          <div class="h-kern-space-default w-kern-space-default bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-large</code>
+          <div class="h-kern-space-default w-kern-space-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-x-large</code>
+          <div class="h-kern-space-default w-kern-space-x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-2x-large</code>
+          <div class="h-kern-space-default w-kern-space-2x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-3x-large</code>
+          <div class="h-kern-space-default w-kern-space-3x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-4x-large</code>
+          <div class="h-kern-space-default w-kern-space-4x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-5x-large</code>
+          <div class="h-kern-space-default w-kern-space-5x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-6x-large</code>
+          <div class="h-kern-space-default w-kern-space-6x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-7x-large</code>
+          <div class="h-kern-space-default w-kern-space-7x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-8x-large</code>
+          <div class="h-kern-space-default w-kern-space-8x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-9x-large</code>
+          <div class="h-kern-space-default w-kern-space-9x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-10x-large</code>
+          <div class="h-kern-space-default w-kern-space-10x-large bg-kern-action-default"></div>
+          <code class="text-kern-12">kern-space-11x-large</code>
+          <div class="h-kern-space-default w-kern-space-11x-large bg-kern-action-default"></div>
+        </div>
+
+        <h3 class="kern-heading-small">
+          Space Shorthands (<code>p-kern-*</code>, <code>gap-kern-*</code>)
+        </h3>
+        <div class="gap-kern-default flex flex-wrap items-start">
+          <div class="bg-kern-lightblue-150 p-kern-small">
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>p-kern-small</code>
+            </div>
+          </div>
+          <div class="bg-kern-lightblue-150 p-kern-default">
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>p-kern-default</code>
+            </div>
+          </div>
+          <div class="bg-kern-lightblue-150 p-kern-large">
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>p-kern-large</code>
+            </div>
+          </div>
+          <div class="bg-kern-lightblue-150 p-kern-x-large">
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>p-kern-x-large</code>
+            </div>
+          </div>
+          <div class="bg-kern-lightblue-150 gap-kern-x-large flex">
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>gap-kern-x-large</code>
+            </div>
+            <div class="bg-kern-layout-background-default px-kern-x-small">
+              <code>gap-kern-x-large</code>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">Dimensions (<code>size-kern-dimension-*</code>)</h3>
+        <div class="gap-kern-default flex flex-wrap items-end">
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-2x-small bg-kern-turquois-500"></div>
+            <code class="text-kern-12">2x-small</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-x-small bg-kern-turquois-500"></div>
+            <code class="text-kern-12">x-small</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-small bg-kern-turquois-500"></div>
+            <code class="text-kern-12">small</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-default bg-kern-turquois-500"></div>
+            <code class="text-kern-12">default</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-2x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">2x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-3x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">3x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-4x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">4x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-5x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">5x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-6x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">6x-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-7x-large bg-kern-turquois-500"></div>
+            <code class="text-kern-12">7x-large</code>
+          </div>
+        </div>
+        <div class="gap-kern-default flex flex-wrap items-end">
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-media-small bg-kern-violet-300"></div>
+            <code class="text-kern-12">media-small</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-media-default bg-kern-violet-300"></div>
+            <code class="text-kern-12">media-default</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-media-large bg-kern-violet-300"></div>
+            <code class="text-kern-12">media-large</code>
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">
+          Numeric Pixel Scale (<code>w-kern-0</code> … <code>w-kern-1920</code>)
+        </h3>
+        <div class="gap-x-kern-default gap-y-kern-x-small grid grid-cols-[10rem_1fr] items-center">
+          <code class="text-kern-12">w-kern-1</code>
+          <div class="h-kern-8 w-kern-1 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-4</code>
+          <div class="h-kern-8 w-kern-4 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-12</code>
+          <div class="h-kern-8 w-kern-12 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-24</code>
+          <div class="h-kern-8 w-kern-24 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-48</code>
+          <div class="h-kern-8 w-kern-48 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-96</code>
+          <div class="h-kern-8 w-kern-96 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-192</code>
+          <div class="h-kern-8 w-kern-192 bg-kern-orange-500"></div>
+          <code class="text-kern-12">w-kern-384</code>
+          <div class="h-kern-8 w-kern-384 bg-kern-orange-500"></div>
+          <code class="text-kern-12">max-w-kern-768</code>
+          <div class="h-kern-8 max-w-kern-768 bg-kern-orange-500 w-full"></div>
+        </div>
+
+        <h3 class="kern-heading-small">Other Sizes</h3>
+        <p
+          class="kern-body max-w-kern-reading-width bg-kern-yellow-100 p-kern-default"
+          title="max-w-kern-reading-width"
+        >
+          <code>max-w-kern-reading-width</code>: This paragraph is limited to KERN's reading width,
+          which keeps lines of running text at a comfortable length. Lorem ipsum dolor sit amet,
+          consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
+          aliqua.
+        </p>
+        <div class="max-w-full overflow-x-auto">
+          <div
+            class="w-kern-screen-size h-kern-8 bg-kern-green-400"
+            title="w-kern-screen-size"
+          ></div>
+        </div>
+        <code class="text-kern-12">w-kern-screen-size</code>
+        <div class="gap-kern-default flex flex-wrap">
+          <div class="bg-kern-grey-100">
+            <p
+              class="kern-body pt-kern-baseline-body-default-padding-top pb-kern-baseline-body-default-padding-bottom bg-kern-layout-background-default"
+            >
+              <code>pt/pb-kern-baseline-body-default-padding-*</code>
+            </p>
+          </div>
+          <div class="bg-kern-grey-100">
+            <p
+              class="kern-heading-medium pt-kern-baseline-heading-medium-padding-top pb-kern-baseline-heading-medium-padding-bottom bg-kern-layout-background-default"
+            >
+              Baseline heading medium
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Breakpoints -->
+      <section id="breakpoints" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Breakpoints</h2>
+        <p class="kern-body">
+          Resize the window to see the box below change at each KERN breakpoint.
+        </p>
+        <div
+          class="p-kern-large rounded-kern-default bg-kern-red-200 kern-sm:bg-kern-orange-200 kern-md:bg-kern-yellow-200 kern-lg:bg-kern-green-200 kern-xl:bg-kern-lightblue-200 kern-xxl:bg-kern-violet-200"
+        >
+          <p class="kern-title">
+            Current breakpoint:
+            <span class="kern-sm:hidden">&lt; kern-sm (576px)</span>
+            <span class="kern-sm:inline kern-md:hidden hidden">kern-sm (≥ 576px)</span>
+            <span class="kern-md:inline kern-lg:hidden hidden">kern-md (≥ 768px)</span>
+            <span class="kern-lg:inline kern-xl:hidden hidden">kern-lg (≥ 992px)</span>
+            <span class="kern-xl:inline kern-xxl:hidden hidden">kern-xl (≥ 1200px)</span>
+            <span class="kern-xxl:inline hidden">kern-xxl (≥ 1600px)</span>
+          </p>
+          <code class="text-kern-12">
+            bg-kern-red-200 kern-sm:bg-kern-orange-200 kern-md:bg-kern-yellow-200
+            kern-lg:bg-kern-green-200 kern-xl:bg-kern-lightblue-200 kern-xxl:bg-kern-violet-200
+          </code>
+        </div>
+        <div class="gap-kern-x-small flex flex-col">
+          <div
+            class="h-kern-8 bg-kern-darkblue-500 w-kern-dimension-small max-kern-lg:w-full"
+          ></div>
+          <code class="text-kern-12">w-kern-dimension-small max-kern-lg:w-full</code>
+        </div>
+      </section>
+
+      <!-- Border Width & Radiuses -->
+      <section id="borders" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Border Width &amp; Radiuses</h2>
+
+        <h3 class="kern-heading-small">Border Width (<code>border-kern-*</code>)</h3>
+        <div class="gap-kern-default flex flex-wrap">
+          <div class="p-kern-default border-kern-darkblue-500 border-kern-none border-solid">
+            <code>border-kern-none</code>
+          </div>
+          <div class="p-kern-default border-kern-darkblue-500 border-kern-light border-solid">
+            <code>border-kern-light</code>
+          </div>
+          <div class="p-kern-default border-kern-darkblue-500 border-kern-default border-solid">
+            <code>border-kern-default</code>
+          </div>
+          <div class="p-kern-default border-kern-darkblue-500 border-kern-bold border-solid">
+            <code>border-kern-bold</code>
+          </div>
+          <div class="p-kern-default border-kern-darkblue-500 border-kern-heavy border-solid">
+            <code>border-kern-heavy</code>
+          </div>
+        </div>
+
+        <h3 class="kern-heading-small">Radius (<code>rounded-kern-*</code>)</h3>
+        <div class="gap-kern-default flex flex-wrap">
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-5x-large bg-kern-darkblue-300 rounded-kern-none"></div>
+            <code class="text-kern-12">rounded-kern-none</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-5x-large bg-kern-darkblue-300 rounded-kern-small"></div>
+            <code class="text-kern-12">rounded-kern-small</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div
+              class="size-kern-dimension-5x-large bg-kern-darkblue-300 rounded-kern-default"
+            ></div>
+            <code class="text-kern-12">rounded-kern-default</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div class="size-kern-dimension-5x-large bg-kern-darkblue-300 rounded-kern-large"></div>
+            <code class="text-kern-12">rounded-kern-large</code>
+          </div>
+          <div class="gap-kern-x-small flex flex-col items-center">
+            <div
+              class="size-kern-dimension-5x-large bg-kern-darkblue-300 rounded-kern-circle"
+            ></div>
+            <code class="text-kern-12">rounded-kern-circle</code>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography -->
+      <section id="typography" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Typography</h2>
+
+        <h3 class="kern-heading-small">Font Family (<code>font-kern-*</code>)</h3>
+        <div class="gap-kern-small text-kern-large-static flex flex-col">
+          <p class="font-kern-default">
+            font-kern-default: The quick brown fox jumps over the lazy dog
+          </p>
+          <p class="font-kern-fira-sans">
+            font-kern-fira-sans: The quick brown fox jumps over the lazy dog
+          </p>
+          <p class="font-kern-fira-mono">
+            font-kern-fira-mono: The quick brown fox jumps over the lazy dog
+          </p>
+        </div>
+
+        <h3 class="kern-heading-small">
+          Font Size: Typography Scale (<code>text-kern-12</code> … <code>text-kern-80</code>)
+        </h3>
+        <div class="gap-kern-x-small leading-kern-medium-static flex flex-col">
+          <p class="text-kern-12">text-kern-12</p>
+          <p class="text-kern-14">text-kern-14</p>
+          <p class="text-kern-16">text-kern-16</p>
+          <p class="text-kern-18">text-kern-18</p>
+          <p class="text-kern-20">text-kern-20</p>
+          <p class="text-kern-21">text-kern-21</p>
+          <p class="text-kern-24">text-kern-24</p>
+          <p class="text-kern-26">text-kern-26</p>
+          <p class="text-kern-32">text-kern-32</p>
+          <p class="text-kern-40">text-kern-40</p>
+          <p class="text-kern-48">text-kern-48</p>
+          <p class="text-kern-56">text-kern-56</p>
+          <p class="text-kern-72">text-kern-72</p>
+          <p class="text-kern-80">text-kern-80</p>
+        </div>
+
+        <h3 class="kern-heading-small">Font Size: Semantic (with line height)</h3>
+        <p class="kern-body kern-body--muted">
+          The background highlights each line box, showing the line height applied along with the
+          font size.
+        </p>
+        <div class="gap-kern-default flex flex-col">
+          <p class="text-kern-small-static bg-kern-lightblue-100">
+            text-kern-small-static (no line height)
+          </p>
+          <p class="text-kern-medium-static bg-kern-lightblue-100">text-kern-medium-static</p>
+          <p class="text-kern-large-static bg-kern-lightblue-100">text-kern-large-static</p>
+          <p class="text-kern-medium-adaptive bg-kern-lightblue-100">text-kern-medium-adaptive</p>
+          <p class="text-kern-large-adaptive bg-kern-lightblue-100">text-kern-large-adaptive</p>
+          <p class="text-kern-x-large-adaptive bg-kern-lightblue-100">text-kern-x-large-adaptive</p>
+          <p class="text-kern-2x-large-adaptive bg-kern-lightblue-100">
+            text-kern-2x-large-adaptive
+          </p>
+        </div>
+
+        <h3 class="kern-heading-small">Font Weight (<code>font-kern-*</code>)</h3>
+        <div class="kern-md:grid-cols-3 gap-kern-small text-kern-large-static grid grid-cols-1">
+          <p class="font-kern-regular">font-kern-regular</p>
+          <p class="font-kern-medium">font-kern-medium</p>
+          <p class="font-kern-semi-bold">font-kern-semi-bold</p>
+          <p class="font-kern-heading-default">font-kern-heading-default</p>
+          <p class="font-kern-heading-balanced">font-kern-heading-balanced</p>
+          <p class="font-kern-title-default">font-kern-title-default</p>
+          <p class="font-kern-body-default">font-kern-body-default</p>
+          <p class="font-kern-body-strong">font-kern-body-strong</p>
+          <p class="font-kern-preline-default">font-kern-preline-default</p>
+          <p class="font-kern-subline-default">font-kern-subline-default</p>
+          <p class="font-kern-label-subtle">font-kern-label-subtle</p>
+          <p class="font-kern-label-default">font-kern-label-default</p>
+        </div>
+
+        <h3 class="kern-heading-small">Line Height (<code>leading-kern-*</code>)</h3>
+        <div class="kern-md:grid-cols-3 gap-kern-default text-kern-16 grid grid-cols-1">
+          <p class="leading-kern-medium-static bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-medium-static</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+          <p class="leading-kern-large-static bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-large-static</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+          <p class="leading-kern-medium-adaptive bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-medium-adaptive</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+          <p class="leading-kern-large-adaptive bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-large-adaptive</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+          <p class="leading-kern-x-large-adaptive bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-x-large-adaptive</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+          <p class="leading-kern-2x-large-adaptive bg-kern-limette-100 p-kern-small">
+            <code>leading-kern-2x-large-adaptive</code> — Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+        </div>
+      </section>
+
+      <!-- Shadows -->
+      <section id="shadows" class="gap-kern-x-large flex flex-col">
+        <h2 class="kern-heading-large">Shadows</h2>
+        <div class="gap-kern-x-large p-kern-default flex flex-wrap">
+          <div
+            class="shadow-kern-elevation-low bg-kern-layout-background-default-surface rounded-kern-default p-kern-large"
+          >
+            <code>shadow-kern-elevation-low</code>
+          </div>
+          <div
+            class="shadow-kern-elevation-default bg-kern-layout-background-default-surface rounded-kern-default p-kern-large"
+          >
+            <code>shadow-kern-elevation-default</code>
+          </div>
+          <div
+            class="shadow-kern-elevation-high bg-kern-layout-background-default-surface rounded-kern-default p-kern-large"
+          >
+            <code>shadow-kern-elevation-high</code>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
